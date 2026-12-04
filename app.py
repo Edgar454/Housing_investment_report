@@ -594,9 +594,3 @@ st.plotly_chart(fig, use_container_width=True)
 st.markdown("""
 Les commentaires confirment globalement les bonnes notes : les voyageurs valorisent surtout l’emplacement, la propreté, le confort et la qualité de l’accueil. Pour vous démarquer, misez sur un logement bien équipé, propre et bien situé, avec un accueil réactif. Ces éléments correspondent aux critères les plus souvent appréciés dans les avis
 """)
-
-st.header("Investir à Lyon : le bon emplacement, le bon équipement et une exploitation maîtrisée")
-
-st.markdown("""
-Le profil à privilégier est un **logement bien situé dans le 5e ou le 6e arrondissement**, qui offrent le meilleur compromis observé entre revenus estimés et concurrence. Misez sur la **propreté, le confort, la climatisation et un système d'arrivée autonome** pour améliorer l'attractivité du bien ; les équipements haut de gamme comme le bain à remous ou la cheminée peuvent aussi permettre de pratiquer des prix plus élevés. Enfin, privilégiez un logement conforme à la réglementation et calculez sa rentabilité après acquisition, charges et frais d'exploitation : dans un marché dominé par des opérateurs déjà implantés, le choix du bien ne suffit pas, sa gestion fera aussi la différence.
-""")
